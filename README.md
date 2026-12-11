@@ -1,4 +1,4 @@
-# Your First Clean Repository
+# First Clean Repository
 
 A minimal Python project demonstrating virtual environments, reproducible dependencies, Git hygiene, and safe environment-based configuration. It prints an application name and confirms whether an API key is loaded without displaying the key.
 
